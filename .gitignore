@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.db
+*.sqlite
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Node (Frontend)
+frontend/node_modules/
+frontend/dist/
+.env.local
+.env.development.local
+.env.next.local
+
+# IDEs
+.vscode/
+.idea/
